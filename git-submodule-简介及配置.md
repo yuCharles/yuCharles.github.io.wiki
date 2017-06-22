@@ -21,8 +21,14 @@
     [submodule "l-lib-android"]
 	path = l-lib-android
 	url = https://xiaolvyun.baidu.com/git/waimai/native/l-lib-android
+  
+### 当你拉取一个有submodule的工程时，需要执行以下命令来初始化
+git clone时自动拉取submodule  
+   > git clone --recursive  
 
-其它命令：  
-    git submodule init  
-    git submodule update --remote  
-    git clone --recursive  
+git 拉取工程后初始化  
+   > git submodule init  
+
+检查每个目录下的submodule并更新到你本地文件保存的版本（如果子模块有改动一定要先保存改动，这个操作会覆盖子模块已有文件！）  
+   > git submodule update --remote  
+
