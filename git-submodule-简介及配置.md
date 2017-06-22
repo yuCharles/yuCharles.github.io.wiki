@@ -32,3 +32,5 @@ git 拉取工程后初始化
 检查每个目录下的submodule并更新到你本地文件保存的版本（如果子模块有改动一定要先保存改动，这个操作会覆盖子模块已有文件！）  
    > git submodule update --remote  
 
+
+[git submodule官方中文文档](https://git-scm.com/book/zh/v2/Git-%E5%B7%A5%E5%85%B7-%E5%AD%90%E6%A8%A1%E5%9D%97)
